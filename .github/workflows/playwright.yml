@@ -13,8 +13,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: lts/*
-          cache: npm
-      - run: npm ci
+      - run: npm install
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test --project=mobile-320 --project=mobile-360 --project=mobile-390 --project=desktop
