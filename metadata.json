@@ -1,0 +1,6 @@
+{
+  "name": "Crosscount",
+  "description": "Mental two-digit multiplication trainer using the Vedic vertically-and-crosswise method with guided lessons, timed races, daily challenges, and mastery progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
